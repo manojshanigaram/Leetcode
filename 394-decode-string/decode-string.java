@@ -1,5 +1,8 @@
 class Solution {
     public String decodeString(String s) {
+        return decode(s);
+    }
+    private String decode(String s){
         Stack<String> str = new Stack<>();
         Stack<Integer> num = new Stack<>();
         String curr = "";
